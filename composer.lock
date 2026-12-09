@@ -670,16 +670,16 @@
         },
         {
             "name": "google/protobuf",
-            "version": "v5.36.2",
+            "version": "v5.37.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/protocolbuffers/protobuf-php.git",
-                "reference": "020bc8e831611869ac387ddd38fbbadd78d15195"
+                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/020bc8e831611869ac387ddd38fbbadd78d15195",
-                "reference": "020bc8e831611869ac387ddd38fbbadd78d15195",
+                "url": "https://api.github.com/repos/protocolbuffers/protobuf-php/zipball/c90b1e95d97591073661bdd7f0562fdc255a7ceb",
+                "reference": "c90b1e95d97591073661bdd7f0562fdc255a7ceb",
                 "shasum": ""
             },
             "require": {
@@ -708,10 +708,10 @@
                 "proto"
             ],
             "support": {
-                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.36.2"
+                "source": "https://github.com/protocolbuffers/protobuf-php/tree/v5.37.0"
             },
-            "time": "2026-09-17T15:56:42+00:00",
-            "published-time": "2026-09-17T15:56:48+00:00"
+            "time": "2026-12-09T15:19:27+00:00",
+            "published-time": "2026-12-09T15:19:35+00:00"
         },
         {
             "name": "graham-campbell/result-type",
@@ -1301,16 +1301,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.45.0",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
+                "reference": "7129f8a374a0fa604800440050edb827a3d9113e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
-                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/7129f8a374a0fa604800440050edb827a3d9113e",
+                "reference": "7129f8a374a0fa604800440050edb827a3d9113e",
                 "shasum": ""
             },
             "require": {
@@ -1530,21 +1530,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-01T17:10:21+00:00",
-            "published-time": "2026-12-01T17:10:33+00:00"
+            "time": "2026-12-08T15:33:02+00:00",
+            "published-time": "2026-12-08T15:33:14+00:00"
         },
         {
             "name": "laravel/prompts",
-            "version": "v0.3.28",
+            "version": "v0.3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/prompts.git",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236"
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/prompts/zipball/72247703c4d4ac1d6122955c90433aa9429bd236",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236",
+                "url": "https://api.github.com/repos/laravel/prompts/zipball/2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
                 "shasum": ""
             },
             "require": {
@@ -1587,10 +1587,10 @@
             ],
             "description": "Add beautiful and user-friendly forms to your command-line applications.",
             "support": {
-                "source": "https://github.com/laravel/prompts/tree/v0.3.28"
+                "source": "https://github.com/laravel/prompts/tree/v0.3.29"
             },
-            "time": "2026-11-23T14:41:10+00:00",
-            "published-time": "2026-11-24T16:27:03+00:00"
+            "time": "2026-12-07T15:51:45+00:00",
+            "published-time": "2026-12-08T16:31:50+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -8449,16 +8449,16 @@
         },
         {
             "name": "laravel/sail",
-            "version": "v1.71.0",
+            "version": "v1.72.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/sail.git",
-                "reference": "6b56b4f316d1e8048fac6840819b49eaef00cda1"
+                "reference": "d54969d15214053fa2286f59eeb4921da1257ecf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/sail/zipball/6b56b4f316d1e8048fac6840819b49eaef00cda1",
-                "reference": "6b56b4f316d1e8048fac6840819b49eaef00cda1",
+                "url": "https://api.github.com/repos/laravel/sail/zipball/d54969d15214053fa2286f59eeb4921da1257ecf",
+                "reference": "d54969d15214053fa2286f59eeb4921da1257ecf",
                 "shasum": ""
             },
             "require": {
@@ -8508,8 +8508,8 @@
                 "issues": "https://github.com/laravel/sail/issues",
                 "source": "https://github.com/laravel/sail"
             },
-            "time": "2026-11-11T14:19:59+00:00",
-            "published-time": "2026-11-17T15:19:48+00:00"
+            "time": "2026-12-07T15:36:17+00:00",
+            "published-time": "2026-12-08T16:32:54+00:00"
         },
         {
             "name": "mockery/mockery",
@@ -11283,16 +11283,16 @@
         },
         {
             "name": "webmozart/assert",
-            "version": "2.5.1",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webmozarts/assert.git",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec"
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webmozarts/assert/zipball/e578132c01bd0c64108386ab20d8217cd175ddec",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec",
+                "url": "https://api.github.com/repos/webmozarts/assert/zipball/b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
                 "shasum": ""
             },
             "require": {
@@ -11343,10 +11343,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webmozarts/assert/issues",
-                "source": "https://github.com/webmozarts/assert/tree/2.5.1"
+                "source": "https://github.com/webmozarts/assert/tree/2.6.0"
             },
-            "time": "2026-11-15T13:41:13+00:00",
-            "published-time": "2026-11-15T13:41:42+00:00"
+            "time": "2026-12-09T11:00:09+00:00",
+            "published-time": "2026-12-09T11:00:28+00:00"
         }
     ],
     "aliases": [],
